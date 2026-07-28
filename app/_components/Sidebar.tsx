@@ -8,6 +8,7 @@ const navItems = [
   { label: 'Dashboard', href: '/'          },
   { label: 'Agents',    href: '/agents'    },
   { label: 'Tasks',     href: '/tasks'     },
+  { label: 'Leads',     href: '/leads'     },
   { label: 'Approvals', href: '/approvals' },
   { label: 'Activity',  href: '/activity'  },
   { label: 'Settings',  href: '/settings'  },
