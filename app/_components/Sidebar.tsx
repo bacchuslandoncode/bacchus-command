@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { logout } from '@/app/_actions/auth'
 
 const navItems = [
   { label: 'Dashboard', href: '/'          },
@@ -74,8 +75,16 @@ export default function Sidebar({ open, onClose }: SidebarProps) {
         })}
       </nav>
 
-      <div className="px-4 py-4 border-t border-zinc-800">
-        <p className="text-xs text-zinc-600 font-mono">v0.1.0</p>
+      <div className="px-4 py-4 border-t border-zinc-800 space-y-3">
+        <form action={logout}>
+          <button
+            type="submit"
+            className="text-xs text-zinc-500 hover:text-red-400 transition-colors font-mono"
+          >
+            Sign out
+          </button>
+        </form>
+        <p className="text-xs text-zinc-700 font-mono">v0.1.0</p>
       </div>
     </aside>
   )
