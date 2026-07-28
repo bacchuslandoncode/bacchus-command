@@ -14,6 +14,10 @@ export type DbTask = {
   assigned_agent: string | null
   created_at: string
   updated_at: string
+  result: string | null
+  error_message: string | null
+  started_at: string | null
+  completed_at: string | null
 }
 
 export type TaskFormState = { error: string } | { success: true } | null
